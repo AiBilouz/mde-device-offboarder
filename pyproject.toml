@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mde-device-offboarder"
+version = "1.0.0"
+description = "Windows desktop GUI to list inactive Microsoft 365 Defender devices and trigger offboarding, portal tagging, and optional Intune/Entra ID cleanup."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "msal>=1.28.0",
+    "msal-extensions>=1.1.0",
+    "requests>=2.31.0",
+    "python-dateutil>=2.8.2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
